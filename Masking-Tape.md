@@ -1,4 +1,3 @@
-# Masking Tape
 Masking tape is the first item that people will probably make. It’s not very useful by itself, but it can be used to craft flex tape, as well as having one secret additional use, that I can’t tell you about.
 
 ## Uses
